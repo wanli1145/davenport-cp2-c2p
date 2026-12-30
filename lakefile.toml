@@ -1,0 +1,6 @@
+name = "davenport"
+version = "0.1.0"
+defaultTargets = ["Davenport"]
+
+[[lean_lib]]
+name = "Davenport"
